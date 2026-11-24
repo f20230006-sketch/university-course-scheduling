@@ -1,0 +1,3 @@
+# Extraction / optional PDF rebuild; core prototype uses Python standard library.
+pdfplumber
+reportlab

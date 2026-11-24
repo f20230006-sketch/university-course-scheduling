@@ -1,0 +1,23 @@
+[
+  {
+    "semester": "2025-26_sem1",
+    "section_rows": 643,
+    "teacher_period_rows": 1619,
+    "rooms": 60,
+    "candidate_conflict_pairs": 1502
+  },
+  {
+    "semester": "2025-26_sem2",
+    "section_rows": 590,
+    "teacher_period_rows": 1571,
+    "rooms": 63,
+    "candidate_conflict_pairs": 1165
+  },
+  {
+    "semester": "2026-27_sem1",
+    "section_rows": 900,
+    "teacher_period_rows": 2251,
+    "rooms": 71,
+    "candidate_conflict_pairs": 2811
+  }
+]

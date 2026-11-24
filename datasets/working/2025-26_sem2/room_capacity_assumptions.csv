@@ -1,0 +1,64 @@
+﻿room,capacity_assumed,capacity_upper_assumed,capacity_verified,basis,room_type,small_first_floor_exception_unresolved
+101,60,60,False,17 Nov MOM: named large classroom,unknown,False
+105,60,60,False,17 Nov MOM: named large classroom,unknown,False
+108,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+110,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+123,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+165,60,60,False,17 Nov MOM: named large classroom,unknown,False
+183,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+184,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+185,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+186,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+189,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+190,30,30,False,Latest clarification: unidentified first-floor default 30; large rooms not yet identified,unknown,True
+205,60,60,False,MOM general default; room-specific verification required,unknown,False
+206,60,60,False,MOM general default; room-specific verification required,unknown,False
+207,60,60,False,MOM general default; room-specific verification required,unknown,False
+208,60,60,False,MOM general default; room-specific verification required,unknown,False
+210,60,60,False,MOM general default; room-specific verification required,unknown,False
+214,60,60,False,MOM general default; room-specific verification required,unknown,False
+215,60,60,False,MOM general default; room-specific verification required,unknown,False
+219A,10,10,False,MOM room-specific assumption,unknown,False
+219B,20,20,False,MOM room-specific assumption,unknown,False
+220,60,60,False,MOM general default; room-specific verification required,unknown,False
+221,60,60,False,MOM general default; room-specific verification required,unknown,False
+222,60,60,False,MOM general default; room-specific verification required,unknown,False
+223,60,60,False,MOM general default; room-specific verification required,unknown,False
+226,60,60,False,MOM general default; room-specific verification required,unknown,False
+228,60,60,False,MOM general default; room-specific verification required,unknown,False
+229,60,60,False,MOM general default; room-specific verification required,unknown,False
+245,60,60,False,MOM general default; room-specific verification required,unknown,False
+254,60,60,False,MOM general default; room-specific verification required,unknown,False
+255,60,60,False,MOM general default; room-specific verification required,unknown,False
+256,60,60,False,MOM general default; room-specific verification required,unknown,False
+257,60,60,False,MOM general default; room-specific verification required,unknown,False
+262,60,60,False,MOM general default; room-specific verification required,unknown,False
+267,60,60,False,MOM general default; room-specific verification required,unknown,False
+268,60,60,False,MOM general default; room-specific verification required,unknown,False
+269,60,60,False,MOM general default; room-specific verification required,unknown,False
+270,60,60,False,MOM general default; room-specific verification required,unknown,False
+271,60,60,False,MOM general default; room-specific verification required,unknown,False
+272,60,60,False,MOM general default; room-specific verification required,unknown,False
+276,60,60,False,MOM general default; room-specific verification required,unknown,False
+277,60,60,False,MOM general default; room-specific verification required,unknown,False
+302,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+303,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+304,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+305,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+306,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+307,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+308,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+309,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+310,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+329,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+330,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+331,60,70,False,17 Nov MOM: third-floor capacity assumption; room type determined separately,unknown,False
+332,50,50,False,MOM room-specific assumption,unknown,False
+333,60,70,False,MOM approximate 60-70; conservative scenario value,unknown,False
+335,60,70,False,MOM approximate 60-70; conservative scenario value,unknown,False
+336,60,70,False,MOM approximate 60-70; conservative scenario value,unknown,False
+MF5,60,60,False,MOM general default; room-specific verification required,unknown,False
+MG1,60,60,False,MOM general default; room-specific verification required,unknown,False
+MS2,60,60,False,MOM general default; room-specific verification required,unknown,False
+MS4,60,60,False,MOM general default; room-specific verification required,unknown,False
+MS6,60,60,False,MOM general default; room-specific verification required,unknown,False

@@ -1,0 +1,7 @@
+Course,Time,Room,Instructor,Penalty
+Algorithms,Mon 11:00,R101,I2,0
+Calculus,Mon 11:00,R201,I1,1
+Optimization,Mon 09:00,R201,I1,0
+Physics,Mon 09:00,R101,I3,0
+Programming,Tue 09:00,R201,I2,3
+Statistics,Tue 09:00,R101,I3,0
