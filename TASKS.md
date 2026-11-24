@@ -19,6 +19,7 @@ Current status: real timetable extraction and pseudonymous working tables exist.
 - [ ] Derive teacher free time from all assigned teaching commitments; no separate external availability input is required.
 - [ ] Optionally assign a continuous 60-minute CCH per core section when all its students and instructor are free. No classroom needed; CCHs may overlap other CCHs for the same teacher; absence is allowed.
 - [ ] Add independent solution validation, baseline comparison, runtime/quality reporting and capacity/enrolment what-if experiments.
+- [ ] Implement the post-registration room reassignment pass for electives and other non-core sections. Compare unused seats and rooms freed against the original assignments, and verify that core rooms stay fixed and no capacity, suitability or room/time violations are introduced. Use labelled simulated final counts for experiments until actual counts are available.
 
 ## Together
 
