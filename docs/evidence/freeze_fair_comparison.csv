@@ -1,0 +1,5 @@
+scope,method,demand,served,unserved,hard_conflicts,eligible_sections,cch,home_matches,lecture_room_pairs,seat_utilization,unused_seats,seconds
+four,flexible greedy,450,180,270,0,18,18,6,4,1.0,0,0.035
+four,MILP with 30-second preference budget,450,180,270,0,18,18,8,9,0.9643,40,7.254
+five,flexible greedy,450,120,330,0,16,16,6,7,1.0,0,0.048
+five,MILP with 30-second preference budget,450,120,330,0,16,16,8,12,1.0,0,12.81

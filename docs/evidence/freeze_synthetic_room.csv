@@ -1,0 +1,3 @@
+method,unused,moved,seconds,assignment
+greedy,40,1,7.90000194683671e-06,"{""A"": ""Large"", ""B"": ""Small""}"
+exact,10,2,0.0009360000258311629,"{""A"": ""Medium"", ""B"": ""Small""}"

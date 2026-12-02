@@ -1,0 +1,9 @@
+case,course,component,status,seat_upper_bound
+expanded,BIO F101,L,optimal,560
+expanded,BIO F101,P,optimal,780
+expanded,BITS F110,L,optimal,600
+expanded,BITS F110,P,optimal,120
+expanded,CS F111,L,optimal,260
+expanded,CS F111,P,optimal,360
+expanded,EEE F111,L,optimal,320
+expanded,MATH F113,L,optimal,380

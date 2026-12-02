@@ -1,0 +1,64 @@
+{
+  "semester": "2026-27_sem1",
+  "component_pool_sizes": {
+    "BIO F101 L": 6,
+    "CS F111 L": 7,
+    "EEE F111 L": 6,
+    "MATH F113 L": 6,
+    "BIO F101 P": 18,
+    "CS F111 P": 7
+  },
+  "compatible_bundles": 35510,
+  "cohorts": 6,
+  "served": 270,
+  "baseline_seats": 180,
+  "cch_count": 36,
+  "cch_eligible": 36,
+  "lecture_same_room_pairs": 16,
+  "capacity_upper_bound": 270,
+  "nodes": 25,
+  "seconds": 0.3217688000004273,
+  "node_limit_reached": false,
+  "demand": [
+    {
+      "simulated_demand": 400,
+      "served": 270,
+      "unserved": 130
+    },
+    {
+      "simulated_demand": 450,
+      "served": 270,
+      "unserved": 180
+    },
+    {
+      "simulated_demand": 500,
+      "served": 270,
+      "unserved": 230
+    },
+    {
+      "simulated_demand": 1000,
+      "served": 270,
+      "unserved": 730
+    }
+  ],
+  "room_pass": [
+    {
+      "extra_students": 0,
+      "evaluated": 14,
+      "seconds": 0.000378099997760728,
+      "moved": 6,
+      "room_periods_released": 18,
+      "unused_before": 488,
+      "unused_after": 278
+    },
+    {
+      "extra_students": 15,
+      "evaluated": 14,
+      "seconds": 0.00034260001848451793,
+      "moved": 4,
+      "room_periods_released": 12,
+      "unused_before": 308,
+      "unused_after": 188
+    }
+  ]
+}

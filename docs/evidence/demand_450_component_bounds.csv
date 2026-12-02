@@ -1,0 +1,7 @@
+case,course,component,status,seat_upper_bound
+demand_450,BIO F101,L,optimal,560
+demand_450,BIO F101,P,optimal,780
+demand_450,CS F111,L,optimal,260
+demand_450,CS F111,P,optimal,360
+demand_450,EEE F111,L,optimal,320
+demand_450,MATH F113,L,optimal,380

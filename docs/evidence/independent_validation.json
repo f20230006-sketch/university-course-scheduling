@@ -1,0 +1,378 @@
+[
+  {
+    "case": "demand_400",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "demand_450",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "demand_500",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "demand_1000",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "closure_101",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "weights_home",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "expanded",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "fixed_clean",
+    "placements": 0,
+    "consultations": 0,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_5s",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_30s",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_60s",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_5s",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_30s",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_60s",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_60",
+    "placements": 6,
+    "consultations": 6,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_60",
+    "placements": 6,
+    "consultations": 6,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_120",
+    "placements": 12,
+    "consultations": 12,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_120",
+    "placements": 12,
+    "consultations": 12,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_180",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_180",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_240",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_240",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_400",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_400",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_500",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_500",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_demand_1000",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_greedy_demand_1000",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_four_wide_shift",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_four_extra_cohorts",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_four_alternate_labs",
+    "placements": 18,
+    "consultations": 18,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_four_split_bundle",
+    "placements": 20,
+    "consultations": 0,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_five_greedy",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_60",
+    "placements": 8,
+    "consultations": 8,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_60",
+    "placements": 8,
+    "consultations": 8,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_120",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_120",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_180",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_180",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_240",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_240",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_400",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_400",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_500",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_500",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_demand_1000",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_greedy_demand_1000",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "reviewed_constraints"
+  },
+  {
+    "case": "freeze_five_wide_shift",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_five_extra_cohorts",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_five_alternate_labs",
+    "placements": 16,
+    "consultations": 16,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "freeze_five_split_bundle",
+    "placements": 16,
+    "consultations": 0,
+    "violations": 0,
+    "scope": "relaxation_constraints_only"
+  },
+  {
+    "case": "room_exact_plus_0",
+    "placements": 14,
+    "consultations": 0,
+    "violations": 0
+  },
+  {
+    "case": "room_exact_plus_15",
+    "placements": 14,
+    "consultations": 0,
+    "violations": 0
+  }
+]

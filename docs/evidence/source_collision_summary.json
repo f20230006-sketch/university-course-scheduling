@@ -1,0 +1,17 @@
+{
+  "room": {
+    "distinct_record_overlap_review": 6,
+    "possible_parallel_listing": 1219,
+    "biology_parallel_listing": 120,
+    "same_title_possible_shared_offering": 10,
+    "outside_supported_period_grid": 45
+  },
+  "teacher_label_id": {
+    "possible_parallel_listing": 1219,
+    "biology_parallel_listing": 120,
+    "ambiguous_source": 4,
+    "same_title_possible_shared_offering": 18,
+    "distinct_record_overlap_review": 6,
+    "outside_supported_period_grid": 44
+  }
+}

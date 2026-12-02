@@ -1,0 +1,7 @@
+cohort,section,record_id,course,component,instructor,room,original_room,shift,seats,capacity,periods
+C01,2863_L1,2026-27_sem1_row0019,BIO F101,L,F0079,101,101,0,60,60,"[[""Thursday"", 1], [""Thursday"", 2]]"
+C01,1008_L7,2026-27_sem1_row0294,CS F111,L,F0032,254,183,0,60,60,"[[""Thursday"", 5], [""Thursday"", 6], [""Tuesday"", 8], [""Tuesday"", 9]]"
+C01,1009_L1,2026-27_sem1_row0569,EEE F111,L,F0023,165,101,-2,60,60,"[[""Friday"", 1], [""Friday"", 2], [""Thursday"", 3]]"
+C01,1012_L1,2026-27_sem1_row0746,MATH F113,L,F0067,205,186,2,60,60,"[[""Friday"", 3], [""Friday"", 4], [""Tuesday"", 7]]"
+C01,2863_P4,2026-27_sem1_row0028,BIO F101,P,F0150,307,307,0,60,60,"[[""Monday"", 7], [""Monday"", 8]]"
+C01,1008_P7,2026-27_sem1_row0301,CS F111,P,F0032,335,335,0,60,60,"[[""Tuesday"", 1], [""Tuesday"", 2]]"

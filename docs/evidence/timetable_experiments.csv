@@ -1,0 +1,9 @@
+case,demand,seat_status,served,unserved,seat_gap,seat_upper,active_cohorts,eligible_sections,preference_status,preference_gap,cch,home_matches,lecture_room_pairs,hard_conflicts,seat_utilization,unused_seats,variables,seconds,closure
+demand_400,400,optimal,180,220,0.0,180.0,3,18,limit,0.11538461538461539,18,7,9,0,0.9643,40,6840,5.714,
+demand_450,450,optimal,180,270,0.0,180.0,3,18,limit,0.11538461538461539,18,7,9,0,0.9643,40,6840,5.773,
+demand_500,500,optimal,180,320,0.0,180.0,3,18,limit,0.11538461538461539,18,7,9,0,0.9643,40,6840,5.71,
+demand_1000,1000,optimal,180,820,0.0,180.0,3,18,limit,0.11683807645346014,18,7,9,0,0.9643,40,6840,5.744,
+closure_101,450,optimal,180,270,0.0,180.0,3,18,limit,0.3333333333333333,18,5,4,0,1.0,0,6768,5.904,101
+weights_home,450,optimal,180,270,0.0,180.0,3,18,limit,0.08823529411764706,18,8,9,0,1.0,0,6840,5.686,
+expanded,450,optimal,120,330,0.0,120.0,2,16,limit,0.8787878787878788,16,1,0,0,1.0,0,11538,6.245,
+fixed_clean,450,optimal,0,450,0.0,-0.0,0,0,optimal,0.0,0,0,0,0,0,0,1356,0.104,

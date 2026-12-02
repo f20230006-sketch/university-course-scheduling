@@ -1,0 +1,13 @@
+{
+  "modeled_conflicts": {
+    "cohort": 0,
+    "teacher": 0,
+    "room": 0
+  },
+  "checked_cch": 36,
+  "new_room_conflicts": 0,
+  "source_candidate_pairs": {
+    "room": 1400,
+    "teacher_label_id": 1411
+  }
+}

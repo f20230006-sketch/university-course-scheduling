@@ -12,3 +12,9 @@ __pycache__/
 # Earlier report is based only on the synthetic prototype.
 /REPORT.md
 /PRESENTATION.md
+/.solver-deps/
+
+# Local report/presentation work is outside the implementation release.
+/FINAL-README.md
+/final-project/*
+!/final-project/results/
